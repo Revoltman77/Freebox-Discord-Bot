@@ -1,0 +1,45 @@
+{
+  "name": "freebox-discord-bot",
+  "version": "1.0.0",
+  "description": "Open-source Discord.js v14 Components V2 bot for Freebox OS monitoring, HD traffic & thermal graphs, smart quiet-window firmware auto-updates, daily network digests, and MinePanel Minecraft port automation.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "pair": "tsx src/scripts/pair.ts",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "keywords": [
+    "freebox",
+    "freebox-os",
+    "discord",
+    "discord-bot",
+    "discord-js",
+    "components-v2",
+    "monitoring",
+    "network-stats",
+    "minecraft",
+    "minepanel",
+    "port-forwarding",
+    "self-hosted",
+    "dokploy"
+  ],
+  "author": "Revoltman77",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.7",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
